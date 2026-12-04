@@ -10,6 +10,8 @@
     --main-typo: #16241F;
     --body-typo: #24332E;
 
+    --color-deep-green: #6B9080; 
+
     --font-size-12: 12px;
     --font-size-16: 16px;
     --font-size-24: 24px;
@@ -38,5 +40,24 @@
 
         background: var(--green-5);
         color: var(--body-typo);
+
+        --toastify-toast-width: 420px;
+        --toastify-font-family: "Inter", sans-serif;
+        
+        --toastify-color-light: var(--green-5);
+        --toastify-text-color-light: var(--main-typo);
+        --toastify-color-progress-light: var(--green-1);
+        
+        --toastify-color-success: var(--green-1);
+        --toastify-icon-color-success: var(--toastify-color-success);
+        --toastify-color-progress-success: var(--toastify-color-success);
+
+        --toastify-color-error: #C44558;
+        --toastify-icon-color-error: var(--toastify-color-error);
+        --toastify-color-progress-error: var(--toastify-color-error);        
+    }
+
+    html {
+        scroll-behavior: smooth;
     }
 }
