@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+    --green-1: #6B9080;
+    --green-2: #A4C3B2;
+    --green-3: #CCE3DE;
+    --green-4: #EAF4F4;
+    --green-5: #F6FFF8;
+    --main-typo: #16241F;
+    --body-typo: #24332E;
+
+    --font-size-12: 12px;
+    --font-size-16: 16px;
+    --font-size-24: 24px;
+    --font-size-32: 32px;
+    --font-size-48: 48px;
+
+    --font-weight-bold: 700;
+    --font-weight-semibold: 600;
+    --font-weight-medium: 500;
+    --font-weight-regular: 400;
+
+    --spacing-tight: 4px;
+    --spacing-close: 8px;
+    --spacing-default: 16px;
+    --spacing-comfortable: 24px;
+    --spacing-loose: 32px;
+    --spacing-generous: 48px;
+}
+
+@layer base {
+    #root {
+        font-family: "Inter", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 400;
+        font-style: normal;
+
+        background: var(--green-5);
+        color: var(--body-typo);
+    }
+}
