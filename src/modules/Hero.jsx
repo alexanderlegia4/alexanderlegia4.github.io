@@ -1,4 +1,5 @@
 import Button from "../components/Button";
+import gridBg from "../assets/grid_bg.svg";
 
 export default function Hero() {
     return (
@@ -15,7 +16,7 @@ export default function Hero() {
                     <Button text={"Contact me"} variant={"secondary"} href={"#contact"} />
                 </div>
             </div>
-            <div className="flex-auto bg-[url(./src/assets/grid_bg.svg)] bg-top-right bg-size-[auto_50%] mask-l-from-50% mask-l-to-95%" />
+            <img src={gridBg} alt="Grid background" className="mask-l-from-50% mask-l-to-95% overflow object-cover float-end"/>
         </section>
     );
 }
