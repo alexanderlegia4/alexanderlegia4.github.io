@@ -1,16 +1,25 @@
-# React + Vite
+# Personal website
+Hello! This is my own website. I figured I would need a simple online portfolio for me to consolidate my projects and experiences.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<img src="./docs/website_cover.png">
 
-Currently, two official plugins are available:
+## Overview
+The website contains:
+- About me
+- Projects
+- Ways to contact me
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### Technical details
+- React, Vite and Tailwind CSS
+- Static website
+- Responsive design
 
-## React Compiler
+## Want to copy the website?
+Not sure why you would want to, but you can if you make a clone:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+`git clone https://github.com/alexanderlegia4/personal-website.git`
 
-## Expanding the ESLint configuration
+<br>
+Make modifications as you need! Run the website using:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+`npm run dev`
