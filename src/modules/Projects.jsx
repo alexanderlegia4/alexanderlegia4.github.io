@@ -11,7 +11,7 @@ export default function Projects() {
             <h1 className="text-(--main-typo) text-4xl font-semibold">
                 Projects
             </h1>
-            <div className="grid grid-cols-3 gap-6 mt-8">
+            <div className="grid grid-cols-3 gap-6 mt-8 group pointer-events-none">
                 <Card 
                     image={avThumb}
                     href='https://github.com/alexanderlegia4/digital-avcrew-runsheet'
