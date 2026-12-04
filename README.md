@@ -23,3 +23,10 @@ Not sure why you would want to, but you can if you make a clone:
 Make modifications as you need! Run the website using:
 
 `npm run dev`
+
+## To do:
+- Responsive design
+- Add Figma designs to the docs
+- Make everything actually modular instead of hardcoded
+- Create view all projects page (new page)
+- Fix logo in about section, or add subtle interactivity
