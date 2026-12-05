@@ -3,7 +3,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 const variant_styles = {
     white: "text-(--green-5) hover:text-(--green-3) hover:decoration-(--green-3)",
     black: "text-(--main-typo) hover:text-(--green-1) hover:decoration-(--green-1)",
-    projectrow: "text-(--main-typo) group-hover:text-(--green-5) group-hover:decoration-(--green-5) hover:text-(--main-typo) hover:decoration-(--main-typo) text-sm"
+    projectrow: "text-(--main-typo) group-hover:text-(--green-5) group-hover:decoration-(--green-5) hover:text-(--main-typo) hover:decoration-(--main-typo) text-xs"
 }
 
 export default function Textlink({ href="/", text=href, variant="black", external=false}) {

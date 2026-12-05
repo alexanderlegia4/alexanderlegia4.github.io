@@ -7,12 +7,8 @@ export default function Projectrow({ year, name, where, built, link }) {
             <td>{name}</td>
             <td>{where}</td>
             <td>{built}</td>
-            <td>
-                <Textlink 
-                    href={link}
-                    external={true}
-                    variant="projectrow"
-                />
+            <td className="text-wrap wrap-anywhere">
+                {link ? <Textlink href={link} external={true} variant="projectrow"/> : ""}
             </td>
         </tr>
     );
