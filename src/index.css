@@ -61,3 +61,19 @@
         scroll-behavior: smooth;
     }
 }
+
+td, th {
+    text-align: left;
+    padding: calc(var(--spacing) * 4) calc(var(--spacing) * 4);
+    border-bottom: 1px solid var(--green-4);
+}
+
+tr:last-child {
+    td {
+        border: none;
+    }
+}
+
+tr, th, td {
+    transition-duration: 300ms;
+}

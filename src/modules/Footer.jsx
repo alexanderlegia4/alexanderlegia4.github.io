@@ -1,7 +1,7 @@
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import footerBg from '../assets/footer_bg.svg'
 import resume from '../assets/LEGIA-Resume.pdf'
-import Link from '../components/Link';
+import Textlink from '../components/Textlink';
 import Copyable from '../components/Copyable';
 
 export default function Footer() {
@@ -22,25 +22,25 @@ export default function Footer() {
                         text='0483 814 381'
                         variant='white'
                     />
-                    <Link
+                    <Textlink
                         href='https://github.com/alexanderlegia4'
                         external={true}
                         variant='white'
                         text={
                             <>
                                 <FontAwesomeIcon icon={['fab', 'fa-github']} className='mr-2'/>
-                                alexanderlegia4 <FontAwesomeIcon icon={['fas', 'fa-arrow-up']} className='rotate-45 text-xs'/>
+                                alexanderlegia4
                             </>
                         }
                     />
-                    <Link
+                    <Textlink
                         href='https://www.linkedin.com/in/alexander-le-gia-5aa7b3452/'
                         external={true}
                         variant='white'
                         text={
                             <>
                                 <FontAwesomeIcon icon={['fab', 'fa-linkedin-in']} className='mr-2'/>
-                                Alexander Le Gia <FontAwesomeIcon icon={['fas', 'fa-arrow-up']} className='rotate-45 text-xs'/>
+                                Alexander Le Gia
                             </>
                         }
                     />
@@ -50,10 +50,10 @@ export default function Footer() {
                     <h1 className="font-[Newsreader] text-4xl">
                         Sitemap
                     </h1>
-                    <Link href='#home' variant='white' text='Home' />
-                    <Link href='#about' variant='white' text='About' />
-                    <Link href='#projects' variant='white' text='Projects' />
-                    <Link href='#contact' variant='white' text='Contact' />
+                    <Textlink href='#home' variant='white' text='Home' />
+                    <Textlink href='#about' variant='white' text='About' />
+                    <Textlink href='#projects' variant='white' text='Projects' />
+                    <Textlink href='#contact' variant='white' text='Contact' />
                 </div>
 
                 <div className='flex flex-col gap-3'>
@@ -61,18 +61,13 @@ export default function Footer() {
                         Other
                     </h1>
                     
-                    <Link href='' variant='white' text='All projects' />
+                    <Textlink href='' variant='white' text='All projects' />
 
-                    <Link 
+                    <Textlink 
                         variant='white'
                         external={true}
                         href={resume}
-                        text={
-                            <>
-                                <span>Resume </span>
-                                <FontAwesomeIcon icon={['fas', 'fa-arrow-up']} className='rotate-45 text-xs'/>
-                            </>
-                        }
+                        text="Resume"
                     />
                 </div>
             </div>

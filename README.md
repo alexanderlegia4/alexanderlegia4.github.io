@@ -14,6 +14,10 @@ The website contains:
 - Static website
 - Responsive design
 
+Hero network/constellation effect from [https://www.bookify.com/apps/constellation-network-maker](https://www.bookify.com/apps/constellation-network-maker)
+
+https://github.com/ncoughlin/scroll-to-hash-element/tree/main
+
 ## Want to copy the website?
 Not sure why you would want to, but you can if you make a clone:
 
@@ -27,6 +31,6 @@ Make modifications as you need! Run the website using:
 ## To do:
 - Responsive design
 - Add Figma designs to the docs
-- Make everything actually modular instead of hardcoded
-- Create view all projects page (new page)
-- Fix logo in about section, or add subtle interactivity
+- Create view all projects page (new page) -> use table
+- Animations for copy + external links
+- Add mechatronics projects + videos to site

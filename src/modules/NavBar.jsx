@@ -1,14 +1,7 @@
-import Link from "../components/Link";
-
-function NavBar() {
+export default function NavBar({ content }) {
     return (
         <nav className="p-6 flex flex-row gap-16 border border-(--green-3) max-h-20 justify-center" id="home">
-            <Link href="#home" text='Home' />
-            <Link href="#about" text='About' />
-            <Link href="#projects" text='Projects' />
-            <Link href="#contact" text='Contact' />
+            {content}
         </nav>
     );
 }
-
-export default NavBar;
