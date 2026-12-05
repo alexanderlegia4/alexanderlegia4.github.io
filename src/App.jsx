@@ -5,7 +5,7 @@ import ScrollToHashElement from './components/ScrollToHash';
 
 export default function App() {
 	return (
-		<BrowserRouter basename={import.meta.env.PROD ? import.meta.env.BASE_URL : '/personal-website/'}>
+		<BrowserRouter>
 			<nav className="sticky top-0 z-50 bg-(--green-5) p-6 flex flex-row gap-16 border border-(--green-3) max-h-20 justify-center" id="home">
 				<Link 
 					className='cursor-pointer duration-300 underline decoration-[1.5px] decoration-transparent text-(--main-typo) hover:text-(--green-1) hover:decoration-(--green-1)' 
