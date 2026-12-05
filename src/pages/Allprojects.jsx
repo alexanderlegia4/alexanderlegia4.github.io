@@ -1,5 +1,4 @@
 import Footer from "../modules/Footer";
-import Textlink from "../components/Textlink";
 import Projectrow from "../components/Projectrow";
 
 export default function Allprojects() {    

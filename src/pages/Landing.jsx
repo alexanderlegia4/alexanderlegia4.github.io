@@ -30,14 +30,14 @@ export default function Landing() {
 			heading="About"
 			body={
 			<>
-				As an aspiring engineer, I've always enjoyed software development as a way to explore how technology can be used to solve real-world problems.
+				I've always enjoyed software development as a way to explore how I can use technology to solve real-world problems.
 				From simple games in Scratch to entire full-stack applications, I want to continue developing my engineering skills through university and other personal projects.
 				<br /><br />
 				I’m now looking to branch out into mechatronics - the intersection of mechanical, electrical and software engineering. Through this, I want to explore how innovations can interact with the world, and possibly help us lead better lives.
 				<br /><br />
 				Having just graduated Year 12, I'm still exploring where I want to take my interests and how they might translate into a future career.
 				<br /><br />
-				In my spare time, I’m usually climbing, cubing or singing my heart out in my room.
+				In my spare time, I’m usually climbing, cubing or singing in my room :)
 			</>
 			}
 			actions={
