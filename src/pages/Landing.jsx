@@ -5,7 +5,7 @@ import Projects from "../modules/Projects"
 import Footer from "../modules/Footer"
 import Button from "../components/Button"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
-import resume from "../assets/LEGIA-resume.pdf"
+import resume from "../assets/LEGIA-Resume.pdf"
 import clr_logo from '../assets/clr_logo.svg'
 import Card from "../components/Card"
 import avThumb from "../assets/av_thumb.png"
