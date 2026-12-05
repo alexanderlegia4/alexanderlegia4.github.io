@@ -2,6 +2,7 @@ import { BrowserRouter, Routes, Route, Link } from 'react-router';
 import Landing from './pages/Landing';
 import Allprojects from './pages/Allprojects'
 import ScrollToHashElement from './components/ScrollToHash';
+import { ScrollToTop } from './components/Scrolltotop';
 
 export default function App() {
 	return (
@@ -37,6 +38,7 @@ export default function App() {
 				</Link>
 			</nav>
 
+			<ScrollToTop />
 			<Routes>
 				<Route path='/' element={<Landing />} />
 				<Route path='/projects' element={<Allprojects />} />
