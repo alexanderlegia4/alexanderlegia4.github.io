@@ -4,16 +4,16 @@ import Projectrow from "../components/Projectrow";
 export default function Allprojects() {    
     return (
         <div className="min-h-screen relative">
-            <div className="p-18">
+            <div className="p-18 max-md:p-6 max-lg:p-10">
                 <h1 className="text-(--main-typo) text-4xl font-semibold">
                     All projects
                 </h1>
-                <table className="w-full border-(--green-1)/40 border-2 shadow-xl rounded-sm border-separate border-spacing-0 mt-4 table-fixed">
+                <table className="w-full border-(--green-1)/40 border-2 shadow-xl rounded-sm border-separate border-spacing-0 mt-4 table-fixed max-lg:shadow-none">
                     <thead>
                         <tr>
                             <th className="w-1/16 border-b border-(--green-3) text-(--main-typo) font-medium text-xl">Year</th>
                             <th className="w-4/16 border-b border-(--green-3) text-(--main-typo) font-medium text-xl">Name</th>
-                            <th className="w-4/16 border-b border-(--green-3) text-(--main-typo) font-medium text-xl">Made at</th>
+                            <th className="w-4/16 border-b border-(--green-3) text-(--main-typo) font-medium text-xl max-lg:hidden!">Made at</th>
                             <th className="w-3/16 border-b border-(--green-3) text-(--main-typo) font-medium text-xl">Built with</th>
                             <th className="w-4/16 border-b border-(--green-3) text-(--main-typo) font-medium text-xl">Link</th>
                         </tr>

@@ -80,3 +80,61 @@ tr:last-child {
 tr, th, td {
     transition-duration: 300ms;
 }
+
+@media screen and (max-width: 70rem) {
+    table {
+        border: 0;
+    }
+
+    table thead {
+        border: none;
+        clip: rect(0 0 0 0);
+        height: 1px;
+        margin: -1px;
+        overflow: hidden;
+        padding: 0;
+        position: absolute;
+        width: 1px;
+    }
+
+    table tr {
+        border: 1px solid rgb(from var(--green-1) r g b / 40%);
+        display: block;
+        margin-bottom: calc(var(--spacing) * 4);
+        border-radius: var(--radius-sm);
+    }
+
+    /*Here we are setting each td display to block*/
+    table td {
+        border-bottom: 1px solid var(--green-3);
+        display: block;
+        font-size: var(--text-sm);
+        text-align: right;
+    }
+
+    /*
+    Now the other data-label we have added on each td comes into play.
+    */
+
+    table td::before {
+        content: attr(data-label);
+        float: left;
+        font-weight: var(--font-weight-semibold);
+        text-transform: capitalize;
+        margin-right: calc(var(--spacing) * 2);
+    }
+
+    table td:last-child {
+        border-bottom: 0;
+    }
+
+    tr:last-child {
+        td {
+            border-bottom: 1px solid var(--green-3);
+        }
+
+        td:last-child {
+            border-bottom: none;
+        }
+    }
+}

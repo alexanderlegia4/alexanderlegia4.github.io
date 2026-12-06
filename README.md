@@ -34,3 +34,4 @@ npm run dev
 ## To do:
 - Add Figma designs to the docs
 - Add mechatronics projects + videos to site
+- Responsive design for the "all projects" page

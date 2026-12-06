@@ -7,7 +7,7 @@ export default function Projects({ cards, viewAllHref }) {
             <h1 className="text-(--main-typo) text-4xl font-semibold">
                 Projects
             </h1>
-            <div className="grid grid-cols-3 gap-6 mt-8 group pointer-events-none mb-6 max-md:grid-cols-1 max-lg:grid-cols-2">
+            <div className="grid grid-cols-3 gap-6 mt-8 group pointer-events-none mb-6 max-md:grid-cols-1 max-2xl:grid-cols-2">
                 {cards}
             </div>
             {viewAllHref}
