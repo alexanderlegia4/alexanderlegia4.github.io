@@ -6,9 +6,9 @@ import Copyable from '../components/Copyable';
 
 export default function Footer() {
     return (
-        <footer className="h-70 bg-(--green-1) text-(--green-5) flex flex-row justify-between">
-            <div className='flex flex-row gap-35 pl-12 pt-12 w-1/2'>
-                <div className='flex flex-col gap-3' id='contact'>
+        <footer className="h-70 bg-(--green-1) text-(--green-5) flex flex-row justify-between max-md:flex-col max-md:h-auto">
+            <div className='flex flex-row gap-35 pl-18 pt-12 w-1/2 max-sm:flex-col max-lg:w-full max-md:px-6 max-md:py-8 max-sm:gap-10 max-lg:flex-wrap max-lg:gap-x-28 max-lg:gap-y-10 max-lg:pl-10'>
+                <div className='flex flex-col gap-3 max-md:gap-2' id='contact'>
                     <h1 className="font-[Newsreader] text-4xl">
                         Contact
                     </h1>
@@ -46,7 +46,7 @@ export default function Footer() {
                     />
                 </div>
 
-                <div className='flex flex-col gap-3'>
+                <div className='flex flex-col gap-3 max-md:gap-2'>
                     <h1 className="font-[Newsreader] text-4xl">
                         Sitemap
                     </h1>
@@ -56,7 +56,7 @@ export default function Footer() {
                     <Textlink href='#contact' variant='white' text='Contact' />
                 </div>
 
-                <div className='flex flex-col gap-3'>
+                <div className='flex flex-col gap-3 max-md:gap-2'>
                     <h1 className="font-[Newsreader] text-4xl">
                         Other
                     </h1>
@@ -72,7 +72,7 @@ export default function Footer() {
                 </div>
             </div>
                 
-            <div className='w-1/2'>
+            <div className='w-1/2 max-xl:w-3/8 max-lg:w-0'>
                 <img src={footerBg} alt="Footer background" className='mask-l-from-50% mask-l-to-90% h-full overflow object-cover float-end'/>
             </div>
         </footer>

@@ -144,6 +144,6 @@ await tsParticles.load({
 
 export default function Particles() {
     return (
-        <div id="tsparticles"className="mask-l-from-50% mask-l-to-95% overflow object-cover float-end w-1/2 h-auto"></div>
+        <div id="tsparticles" className="mask-l-from-50% mask-l-to-95% overflow object-cover float-end w-3/4 h-[60dvh] max-sm:absolute max-sm:-z-10 max-sm:opacity-20 max-sm:mask-none"></div>
     );
 }

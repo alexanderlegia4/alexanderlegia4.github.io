@@ -7,7 +7,7 @@ import { ScrollToTop } from './components/Scrolltotop';
 export default function App() {
 	return (
 		<BrowserRouter>
-			<nav className="sticky top-0 z-50 bg-(--green-5) p-6 flex flex-row gap-16 border border-(--green-3) max-h-20 justify-center" id="home">
+			<nav className="sticky top-0 z-50 bg-(--green-5) p-6 flex flex-row gap-16 border border-(--green-3) max-h-20 justify-center max-sm:gap-7" id="home">
 				<Link 
 					className='cursor-pointer duration-300 underline decoration-[1.5px] decoration-transparent text-(--main-typo) hover:text-(--green-1) hover:decoration-(--green-1)' 
 					to={"/#hero"}

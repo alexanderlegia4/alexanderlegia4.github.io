@@ -7,7 +7,7 @@ export default function Button({ text, variant="primary", icon, href="#hero", ex
     return (
         <a 
             href={href}
-            className={`pt-3 pb-3 pr-9 pl-9 rounded-sm font-medium duration-300 cursor-pointer ${variant_styles[variant]}`}
+            className={`pt-3 pb-3 pr-9 pl-9 rounded-sm font-medium duration-300 cursor-pointer text-center ${variant_styles[variant]}`}
             target={external ? '_blank' : undefined}
             rel={external ? 'noopener noreferrer' : undefined}
         >

@@ -29,6 +29,9 @@
     --spacing-comfortable: 24px;
     --spacing-loose: 32px;
     --spacing-generous: 48px;
+
+    --breakpoint-md: 50rem;
+    --breakpoint-lg: 70rem;
 }
 
 @layer base {
