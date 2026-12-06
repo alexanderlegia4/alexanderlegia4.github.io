@@ -1,19 +1,36 @@
-# Hi, I'm Alex 👋
+# Personal website
+Hello! This is my own website. I figured I would need a simple online portfolio for me to consolidate my projects and experiences.
 
-I'm a recent Year 12 graduate and an aspiring engineer interested in software development with experience in Audio/Visual technology.
+<img src="./docs/website_cover.png">
 
-Am familiar with:
-- Python 
-    - Data Analysis (including Pandas, numpy, matplotlib)
-    - Machine Learning (including scikit-learn, OpenCV)
-- Web development
-    - Vanilla HTML, CSS, JS
-    - Just getting started with React + Vite and TailwindCSS
+## Overview
+The website contains:
+- About me
+- Projects
+- Ways to contact me
 
-## Projects
+### Technical details
+- React, Vite and Tailwind CSS (I built this site as a way to learn these)
+- Static website
+- Responsive design
 
-### Digital AV Crew Run Sheet
-A web application designed to help school AV crews manage live events and replace paper-based run sheets.
+### References
+1. Hero network/constellation effect from [bookify website](https://www.bookify.com/apps/constellation-network-maker)
+2. Component to enable scrolling to HTML hash anchors from [ncoughlin](https://github.com/ncoughlin/scroll-to-hash-element/tree/main)
 
-### Gesture-Controlled Mouse
-A computer-vision project that uses hand gestures to control the mouse cursor in real time.
+## Want to copy the website?
+Not sure why you would want to, but you can if you make a clone:
+
+```
+git clone https://github.com/alexanderlegia4/personal-website.git
+```
+<br>
+Make modifications as you need! Run the website using:
+
+```
+npm run dev
+```
+
+## To do:
+- Add Figma designs to the docs
+- Add mechatronics projects + videos to site
