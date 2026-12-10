@@ -8,9 +8,9 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import resume from "../assets/LEGIA-Resume.pdf"
 import clr_logo from '../assets/clr_logo.svg'
 import Card from "../components/Card"
-import avThumb from "../assets/av_thumb.png"
-import learnerThumb from "../assets/learner_thumb.png"
-import airblockThumb from "../assets/airblock_thumb.png"
+import avThumb from "../assets/av_thumb.jpg"
+import learnerThumb from "../assets/learner_thumb.jpg"
+import airblockThumb from "../assets/airblock_thumb.jpg"
 
 
 export default function Landing() {

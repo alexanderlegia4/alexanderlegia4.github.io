@@ -59,7 +59,7 @@ export default function Allprojects() {
                             name="Smart Home Mechatronic System"
                             where="Sydney Distance Education High School (Assignment)"
                             built="Python, Micro:Bit"
-                            link=""
+                            link="https://youtu.be/8BVheDwDZRE"
                         />
                         <Projectrow 
                             year="2024"
